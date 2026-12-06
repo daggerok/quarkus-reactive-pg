@@ -1,4 +1,17 @@
 # quarkus-reactive-pg [![Build Status](https://travis-ci.org/daggerok/quarkus-reactive-pg.svg?branch=master)](https://travis-ci.org/daggerok/quarkus-reactive-pg)
+## Build and run
+
+Requires JDK 8 (Quarkus 0.17 era; built and tested on Zulu 8); the Maven wrapper is included, no local Maven needed. The tests need no database.
+
+```bash
+export JAVA_HOME=$(/usr/libexec/java_home -v 1.8)   # macOS; on Linux point it to any JDK 8
+./mvnw -B package                                   # build and run the tests (QuarkusTest)
+```
+
+To run the app against Postgres (Docker required), see "getting started" below.
+
+CI: GitHub Actions, [ci.yml](.github/workflows/ci.yml), builds with JDK 8.
+
 Quarkus micro-profile starter using Gradle / Maven build tools.
 
 _getting started_
